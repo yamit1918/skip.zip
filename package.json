@@ -1,0 +1,13 @@
+{
+  "name": "skip.zip",
+  "version": "1.0.0",
+  "description": "Type a ZIP / postal code, skip the rest of the address. Drop-in autofill for city, state and country on any web form.",
+  "main": "src/skip-zip.js",
+  "browser": "src/skip-zip.js",
+  "files": ["src", "php"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["zip", "zipcode", "postal-code", "autofill", "address", "forms", "autocomplete"],
+  "license": "MIT"
+}
