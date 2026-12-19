@@ -1,2 +1,2 @@
 # skip.zip
-fill the zip, skip city, state and maybe even country.
+Fill the zip. Skip city, state and maybe even country.
